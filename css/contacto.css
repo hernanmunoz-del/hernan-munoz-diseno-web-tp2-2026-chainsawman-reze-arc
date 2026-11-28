@@ -1,0 +1,339 @@
+/* ========================================
+   CONTACTO
+======================================== */
+
+
+/* ========================================
+   BANNER
+======================================== */
+
+.banner-contacto {
+    min-height: 400px;
+
+    display: flex;
+
+    align-items: center;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.90),
+            rgba(0, 0, 0, 0.48)
+        ),
+        url("../img/contacto/wallpaperflare.com_wallpaper.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+}
+
+
+
+
+.banner-contacto h1 {
+    font-size: 58px;
+
+    margin-bottom: 12px;
+}
+
+
+
+
+/* ========================================
+   CONTENIDO
+======================================== */
+
+.contacto-contenido {
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 75px 0 90px;
+}
+
+
+.contacto-presentacion {
+    max-width: 720px;
+
+    margin-bottom: 55px;
+}
+
+
+.contacto-presentacion h2 {
+    font-size: 40px;
+
+    line-height: 1.1;
+
+    margin-bottom: 18px;
+}
+
+
+.contacto-presentacion p {
+    color: #bdbdbd;
+}
+
+
+/* ========================================
+   TARJETAS
+======================================== */
+
+.contacto-enlaces {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 18px;
+
+    margin-bottom: 80px;
+}
+
+
+.contacto-tarjeta {
+    background-color: #171717;
+
+    border: 1px solid #292929;
+
+    padding: 30px;
+
+    min-height: 210px;
+
+    transition: 0.3s;
+}
+
+
+.contacto-tarjeta:hover {
+    border-color: #c3202b;
+
+    transform: translateY(-3px);
+}
+
+
+.contacto-tarjeta h3 {
+    font-size: 23px;
+
+    margin-bottom: 14px;
+}
+
+
+.contacto-tarjeta p {
+    color: #aaaaaa;
+
+    margin-bottom: 25px;
+}
+
+
+.contacto-tarjeta a {
+    color: #c3202b;
+
+    font-weight: 600;
+
+    font-size: 13px;
+}
+
+
+/* ========================================
+   FORMULARIO FUTURO
+======================================== */
+
+.formulario-futuro {
+    display: flex;
+
+    gap: 60px;
+
+    align-items: center;
+
+    padding: 50px;
+
+    background-color: #171717;
+
+    border: 1px solid #292929;
+}
+
+
+.formulario-futuro > div {
+    width: 50%;
+}
+
+
+.formulario-futuro h2 {
+    font-size: 35px;
+
+    margin-bottom: 15px;
+}
+
+
+.formulario-futuro p {
+    color: #aaaaaa;
+}
+
+
+/* ========================================
+   FORMULARIO DE CONTACTO
+======================================== */
+
+.formulario-contacto {
+    width: 50%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+
+/* Cada campo */
+
+.campo-formulario {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+
+/* Etiquetas */
+
+.campo-formulario label {
+
+    font-weight: 600;
+
+    font-size: 11px;
+
+    letter-spacing: 1.5px;
+
+    color: #c3202b;
+}
+
+
+/* Inputs y textarea */
+
+.campo-formulario input,
+.campo-formulario textarea {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    background-color: #0d0d0d;
+
+    border: 1px solid #333333;
+
+    border-radius: 4px;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+/* Texto de ejemplo */
+
+.campo-formulario input::placeholder,
+.campo-formulario textarea::placeholder {
+    color: #666666;
+}
+
+
+/* Cuando escribís */
+
+.campo-formulario input:focus,
+.campo-formulario textarea:focus {
+    border-color: #c3202b;
+
+    background-color: #111111;
+}
+
+
+/* Textarea */
+
+.campo-formulario textarea {
+    resize: vertical;
+
+    min-height: 130px;
+}
+
+
+/* Botón */
+
+.boton-enviar {
+    align-self: flex-start;
+
+    margin-top: 5px;
+
+    padding: 13px 25px;
+
+    background-color: #c3202b;
+
+    border: 1px solid #c3202b;
+
+    color: #ffffff;
+
+    font-weight: 600;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.boton-enviar:hover {
+    background-color: transparent;
+
+    color: #ffffff;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media screen and (max-width: 900px) {
+
+    .formulario-futuro {
+        flex-direction: column;
+    }
+
+    .formulario-futuro > div,
+    .formulario-contacto {
+        width: 100%;
+    }
+}
+
+
+/* ========================================
+   MENSAJE DE CONFIRMACION
+======================================== */
+
+.mensaje-enviado {
+    display: none;
+
+    margin-top: 10px;
+
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #ffffff;
+
+    border-left: 3px solid #c3202b;
+
+    padding-left: 12px;
+}
+
+
+.mensaje-enviado.visible {
+    display: block;
+}
+

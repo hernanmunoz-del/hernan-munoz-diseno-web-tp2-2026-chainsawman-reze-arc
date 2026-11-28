@@ -1,0 +1,988 @@
+/* ========================================
+   TIPOGRAFIAS
+======================================== */
+
+@font-face {
+    font-family: "Anantason";
+    src: url("../fonts/Anantason-ExtraBoldExtraExpanded.ttf");
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../fonts/NotoSans-Variable.ttf");
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+
+/* ========================================
+   ESTILOS GENERALES
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0b0b;
+    color: #f4f1ea;
+
+    font-family: "Noto Sans", Arial, sans-serif;
+    font-weight: 400;
+
+    line-height: 1.6;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* ========================================
+   TITULOS
+======================================== */
+
+h1,
+h2,
+h3 {
+    font-family: "Anantason", Impact, sans-serif;
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.5px;
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.encabezado {
+    background-color: #070707;
+
+    border-bottom: 1px solid #252525;
+
+    padding: 18px 0;
+}
+
+
+/*
+   Hacemos que header use prácticamente
+   todo el ancho de la pantalla.
+*/
+
+.encabezado-contenido {
+    width: 100%;
+    max-width: none;
+
+    padding-left: 32px;
+    padding-right: 32px;
+
+    margin: 0;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+
+/* Logo bien hacia la izquierda */
+
+.logo {
+    margin-right: auto;
+}
+
+.logo img {
+    width: 180px;
+}
+
+
+/* Navegación hacia la derecha */
+
+.navegacion {
+    margin-left: auto;
+}
+
+
+/* ========================================
+   MENU
+======================================== */
+
+.menu {
+    display: flex;
+
+    align-items: center;
+
+    gap: 34px;
+
+    list-style: none;
+}
+
+.menu a {
+    font-family: "Anantason", Impact, sans-serif;
+
+    font-weight: 800;
+
+    font-size: 13px;
+
+    text-transform: uppercase;
+
+    color: #eeeeee;
+
+    letter-spacing: 0.5px;
+
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #c3202b;
+}
+
+
+/* ========================================
+   HERO
+======================================== */
+
+.hero {
+    padding: 80px 0;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.88) 0%,
+            rgba(0, 0, 0, 0.78) 35%,
+            rgba(0, 0, 0, 0.55) 60%,
+            rgba(0, 0, 0, 0.30) 100%
+        ),
+        url("../img/home/banner-hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+
+/* Contenedor del Hero un poco más ancho */
+
+.hero .contenedor {
+    width: 94%;
+    max-width: 1450px;
+}
+
+
+.hero-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 60px;
+}
+
+
+/* Texto */
+
+.hero-texto {
+    width: 52%;
+}
+
+
+/* Zona del poster */
+
+.hero-imagen {
+    width: 42%;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+
+/* Poster */
+
+.hero-imagen img {
+    width: 100%;
+    max-width: 480px;
+
+    border: 1px solid #303030;
+    border-radius: 18px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.55);
+}
+
+
+/* ========================================
+   GENERO
+======================================== */
+
+.genero {
+
+
+    font-weight: 600;
+
+    color: #c3202b;
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 18px;
+}
+
+
+/* ========================================
+   HERO TITULO
+======================================== */
+
+.hero h1 {
+    font-size: 62px;
+
+    line-height: 1;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    display: block;
+
+    color: #c3202b;
+
+    font-size: 31px;
+
+    margin-top: 12px;
+}
+
+
+/* ========================================
+   HERO SUBTITULO
+======================================== */
+
+.hero h2 {
+    font-family: "Noto Sans", Arial, sans-serif;
+
+    font-weight: 600;
+
+    font-size: 21px;
+
+    margin-bottom: 20px;
+
+    color: #f4f1ea;
+}
+
+
+/* ========================================
+   HERO TEXTO
+======================================== */
+
+.hero-texto > p:not(.genero) {
+
+    font-weight: 400;
+
+    color: #d0d0d0;
+
+    max-width: 650px;
+
+    margin-bottom: 30px;
+}
+
+
+/* ========================================
+   BOTONES
+======================================== */
+
+.boton {
+    display: inline-block;
+
+    background-color: #b51c26;
+
+    color: #ffffff;
+
+    border: 1px solid #b51c26;
+
+    padding: 13px 26px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: transparent;
+
+    color: #ffffff;
+}
+
+
+.boton-secundario {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    padding: 12px 24px;
+
+    border: 1px solid #b51c26;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.boton-secundario:hover {
+    background-color: #b51c26;
+}
+
+
+/* ========================================
+   HISTORIA
+======================================== */
+
+.historia {
+    background-color: #181818;
+
+    padding: 90px 0;
+}
+
+.historia-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 45px;
+}
+
+.historia-texto {
+    width: 40%;
+}
+
+.historia-imagen {
+    width: 57%;
+}
+
+.historia-imagen img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 16px;
+}
+
+/* ========================================
+   ETIQUETAS
+======================================== */
+
+.seccion-etiqueta {
+
+    font-weight: 600;
+
+    color: #c3202b;
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 12px;
+}
+
+.historia h1,
+.historia h2 {
+    font-size: 39px;
+
+    line-height: 1.1;
+
+    margin-bottom: 24px;
+}
+
+.historia-texto p {
+
+    font-weight: 400;
+
+    color: #c6c6c6;
+
+    margin-bottom: 16px;
+}
+
+
+/* ========================================
+   DESTACADOS
+======================================== */
+
+.destacados {
+    background-color: #0b0b0b;
+
+    padding: 90px 0;
+}
+
+.titulo-seccion {
+    margin-bottom: 40px;
+}
+
+.titulo-seccion h2 {
+    font-size: 42px;
+}
+
+.tarjetas {
+    display: flex;
+
+    gap: 25px;
+}
+
+.tarjeta {
+    width: 33.33%;
+
+    background-color: #171717;
+
+    border: 1px solid #292929;
+
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    border-color: #b51c26;
+}
+
+.tarjeta img {
+    width: 100%;
+
+    height: 240px;
+
+    object-fit: cover;
+}
+
+.tarjeta-texto {
+    padding: 24px;
+}
+
+.tarjeta h3 {
+    font-size: 21px;
+
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+
+    font-weight: 400;
+
+    color: #bdbdbd;
+
+    font-size: 14px;
+
+    margin-bottom: 18px;
+}
+
+.tarjeta a {
+
+    font-weight: 600;
+
+    color: #c3202b;
+
+    font-size: 13px;
+}
+
+
+/* ========================================
+   BANNER REZE
+======================================== */
+
+.banner-reze {
+    width: 100%;
+
+    background-color: #000000;
+}
+
+.banner-reze img {
+    width: 100%;
+
+    height: 450px;
+
+    object-fit: cover;
+
+    object-position: center;
+}
+
+
+/* ========================================
+   EXPLORA EL UNIVERSO
+======================================== */
+
+.universo {
+    background-color: #181818;
+
+    padding: 90px 0;
+}
+
+.universo-enlaces {
+    display: flex;
+
+    gap: 20px;
+}
+
+.universo-enlaces a {
+    width: 25%;
+
+    padding: 28px 15px;
+
+    border: 1px solid #363636;
+
+    text-align: center;
+
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.universo-enlaces a:hover {
+    background-color: #c3202b;
+
+    border-color: transparent;
+}
+
+
+
+/* Links generales */
+
+.pie .redes a {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 32px;
+
+    color: #ffffff;
+
+    font-weight: 600;
+    font-size: 14px;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+
+/* ========================================
+   INSTAGRAM
+======================================== */
+
+.pie .redes .red-instagram::before {
+    content: "";
+
+    display: inline-block;
+
+    width: 22px;
+    height: 22px;
+
+    margin-right: 8px;
+
+    background-image:
+        url("../img/redes/Instagram_logo_2022.svg");
+
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    flex-shrink: 0;
+}
+
+
+/* ========================================
+   TWITTER / X
+======================================== */
+
+.pie .redes .red-twitter::before {
+    content: "";
+
+    display: inline-block;
+
+    width: 21px;
+    height: 21px;
+
+    margin-right: 8px;
+
+    background-image:
+        url("../img/redes/twitter.svg");
+
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    flex-shrink: 0;
+}
+
+
+/* ========================================
+   YOUTUBE
+   Logo completo
+======================================== */
+
+.pie .redes .red-youtube {
+    width: 105px;
+    height: 30px;
+
+    margin-left: -5px;
+
+    font-size: 0;
+
+    background-image:
+        url("../img/redes/yt_logo_fullcolor_white_digital.png");
+
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    flex-shrink: 0;
+}
+
+
+/* YouTube ya tiene icono + nombre */
+
+.pie .redes .red-youtube::before {
+    display: none;
+}
+
+
+/* Hover */
+
+.pie .redes a:hover {
+    opacity: 0.78;
+}
+
+
+/* ========================================
+   NOMBRE + MATERIA
+======================================== */
+
+.pie-contenido > div:first-child {
+    margin: 0;
+}
+
+
+.nombre {
+    display: flex;
+
+    align-items: center;
+
+    font-weight: 600;
+
+    color: #ffffff;
+
+    font-size: 15px;
+}
+
+
+/* Rombo rojo */
+
+.nombre::after {
+    content: "";
+
+    width: 7px;
+
+    height: 7px;
+
+    background-color: #c3202b;
+
+    margin-left: 18px;
+
+    transform: rotate(45deg);
+}
+
+
+.pie p {
+
+    font-weight: 400;
+
+    color: #aaaaaa;
+
+    font-size: 14px;
+}
+
+/* ========================================
+   FOOTER - ALTURA FINAL
+======================================== */
+
+.pie {
+    background-color: #060606;
+
+    border-top: 1px solid #292929;
+
+    padding: 32px 0;
+
+    min-height: 110px;
+
+    display: flex;
+    align-items: center;
+}
+
+
+/* Contenido interno */
+
+.pie-contenido {
+    width: 100%;
+    max-width: none;
+
+    padding-left: 28px;
+    padding-right: 28px;
+
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Creditos izquierda */
+
+.pie-creditos,
+.pie-contenido > div:first-child {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    margin-right: auto;
+}
+
+
+/* Redes derecha */
+
+.pie .redes {
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    margin-left: auto;
+    margin-right: 0;
+
+    justify-content: flex-end;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media screen and (max-width: 900px) {
+
+    .encabezado-contenido {
+        flex-direction: column;
+
+        gap: 20px;
+
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .logo {
+        margin-right: 0;
+    }
+
+    .navegacion {
+        margin-left: 0;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+
+    .hero-contenido,
+    .historia-contenido {
+        flex-direction: column;
+    }
+
+
+    .hero-texto,
+    .hero-imagen,
+    .historia-texto,
+    .historia-imagen {
+        width: 100%;
+    }
+
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+
+    .tarjetas {
+        flex-direction: column;
+    }
+
+
+    .tarjeta {
+        width: 100%;
+    }
+
+
+    .universo-enlaces {
+        flex-wrap: wrap;
+    }
+
+
+    .universo-enlaces a {
+        width: 47%;
+    }
+
+
+    .pie-contenido {
+        flex-direction: column;
+
+        gap: 25px;
+
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+
+    .redes {
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+}
+
+.confirmacion .historia-imagen img {
+    height: auto;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.confirmacion {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+.confirmacion main {
+
+    flex: 1;
+
+}
+
+.error404 {
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+background-color: #0b0b0b;
+}
+
+.error404 .historia {
+background-color: transparent;
+padding: 40px 0;
+}
+
+.error404 .historia-imagen img {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+    margin: 0 auto;
+}
+
+
+.error404 .historia-texto .numero-error {
+
+    font-family: "Anantason", sans-serif;
+
+    font-size: clamp(48px, 10vw, 550px);
+
+    font-weight: 800;
+
+    color: #c3202b;
+
+    line-height: 1;
+
+    margin-bottom: 20px;
+
+}
+
+/* ANIMACION DE ENTRADA */
+
+@keyframes entradaSuave {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-texto {
+    animation: entradaSuave 0.8s ease-out;
+}
+
+.hero-imagen {
+    animation: entradaSuave 1s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-texto,
+    .hero-imagen {
+        animation: none;
+    }
+}
+
+.miga {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 0;
+    display: flex;
+    gap: 10px;
+    color: #999999;
+    font-size: 13px;
+    border-bottom: 1px solid #292929;
+}
+
+.menu .activo {
+    color: #c3202b;
+}
+
+.banner-interno-texto {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}

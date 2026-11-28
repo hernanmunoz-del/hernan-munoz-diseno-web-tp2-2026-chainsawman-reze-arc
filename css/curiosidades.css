@@ -1,0 +1,312 @@
+/* ========================================
+   CURIOSIDADES
+======================================== */
+
+
+
+
+/* ========================================
+   BANNER
+======================================== */
+
+.banner-curiosidades {
+    min-height: 400px;
+
+    display: flex;
+
+    align-items: center;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.90),
+            rgba(0, 0, 0, 0.45)
+        ),
+        url("../img/curiosidades/chainsaw-man-the-movie-reze-arc-2025-829825.webp");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+}
+
+
+
+.banner-curiosidades h1 {
+    font-size: 58px;
+
+    margin-bottom: 12px;
+}
+
+
+
+
+
+
+/* ========================================
+   ESTRUCTURA
+======================================== */
+
+.pagina-interna {
+    background-color: #101010;
+
+    padding: 70px 0 90px;
+}
+
+
+.contenido-interno {
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 50px;
+}
+
+
+.contenido-principal {
+    width: 72%;
+}
+
+
+.aside-interno {
+    width: 28%;
+
+    background-color: #171717;
+
+    border: 1px solid #292929;
+
+    padding: 26px;
+}
+
+
+/* ========================================
+   CURIOSIDADES GRANDES
+======================================== */
+
+.curiosidad-destacada {
+    display: flex;
+
+    align-items: center;
+
+    gap: 35px;
+
+    background-color: #171717;
+
+    border: 1px solid #292929;
+
+    margin-bottom: 30px;
+
+    padding: 25px;
+}
+
+
+.curiosidad-destacada > div {
+    width: 52%;
+}
+
+
+.curiosidad-destacada > img {
+    width: 52%;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 12px;
+
+    display: block;
+}
+
+
+.curiosidad-destacada h2 {
+    font-size: 31px;
+
+    line-height: 1.1;
+
+    margin-bottom: 18px;
+}
+
+
+.curiosidad-destacada p {
+    color: #c5c5c5;
+
+    margin-bottom: 12px;
+}
+
+
+.invertida {
+    flex-direction: row;
+}
+
+
+/* ========================================
+   TEXTO
+======================================== */
+
+.bloque-texto {
+    margin: 55px 0;
+}
+
+
+.bloque-texto h2 {
+    font-size: 38px;
+
+    margin-bottom: 20px;
+}
+
+
+.bloque-texto p {
+    color: #c7c7c7;
+
+    margin-bottom: 14px;
+}
+
+
+/* ========================================
+   GALERIA
+======================================== */
+
+.galeria-pelicula {
+    display: flex;
+
+    gap: 15px;
+
+    margin-top: 35px;
+}
+
+
+.galeria-pelicula img {
+    width: 33.33%;
+
+    height: 190px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+
+/* ========================================
+   ASIDE
+======================================== */
+
+.aside-interno h3 {
+    font-size: 20px;
+
+    margin-bottom: 20px;
+}
+
+
+.datos-lista {
+    list-style: none;
+
+    margin-bottom: 30px;
+}
+
+
+.datos-lista li {
+    padding: 13px 0;
+
+    border-bottom: 1px solid #303030;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.datos-lista span {
+    color: #888888;
+
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+}
+
+
+.datos-lista strong {
+    margin-top: 3px;
+
+    font-size: 14px;
+}
+
+
+.aside-imagen img {
+    width: 100%;
+
+    border-radius: 12px;
+}
+
+
+/* ========================================
+   CTA
+======================================== */
+
+.cta-interno {
+    background-color: #c3202b;
+
+    padding: 34px 5%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+
+.cta-interno a {
+    border: 1px solid white;
+
+    padding: 12px 20px;
+}
+
+
+.cta-interno a:hover {
+    background-color: white;
+
+    color: #111111;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media screen and (max-width: 900px) {
+
+    .contenido-interno {
+        flex-direction: column;
+    }
+
+    .contenido-principal,
+    .aside-interno {
+        width: 100%;
+    }
+
+    .curiosidad-destacada,
+    .invertida {
+        flex-direction: column;
+    }
+
+    .curiosidad-destacada > div,
+    .curiosidad-destacada > img {
+        width: 100%;
+    }
+
+    .galeria-pelicula {
+        flex-direction: column;
+    }
+
+    .galeria-pelicula img {
+        width: 100%;
+    }
+}
